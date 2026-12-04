@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-04",
+    "added": [
+      {
+        "name": "GLM-5.4 (Max)",
+        "creator": "Z AI",
+        "index": 42,
+        "blended": 2.15
+      },
+      {
+        "name": "MiniCPM5-15B-A2.5B",
+        "creator": "OpenBMB",
+        "index": 11,
+        "blended": null
+      },
+      {
+        "name": "Qwen4 35B A3B (Xhigh)",
+        "creator": "Alibaba",
+        "index": 25,
+        "blended": 0.135
+      },
+      {
+        "name": "Tencent Hy4 Flash",
+        "creator": "Tencent",
+        "index": 24,
+        "blended": 0.123
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Qwen3.8-Flash-Next",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "params",
+            "from": 180,
+            "to": 176
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "added": [],
     "removed": [],

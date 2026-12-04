@@ -3,6 +3,31 @@
     "date": "2026-12-04",
     "added": [
       {
+        "name": "MiniMax-M4",
+        "creator": "MiniMax",
+        "index": 47,
+        "blended": 1.375
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Qwen4 35B A3B (Xhigh)",
+        "creator": "Alibaba",
+        "fields": [
+          {
+            "field": "params",
+            "from": 57,
+            "to": 35
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "added": [
+      {
         "name": "GLM-5.4 (Max)",
         "creator": "Z AI",
         "index": 42,

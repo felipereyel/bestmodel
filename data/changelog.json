@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-08",
+    "added": [
+      {
+        "name": "GLM-5.4 (High)",
+        "creator": "Z AI",
+        "index": 36,
+        "blended": 2.15
+      },
+      {
+        "name": "GLM-5.4 (Low)",
+        "creator": "Z AI",
+        "index": 31,
+        "blended": 2.15
+      },
+      {
+        "name": "Ling 3.2 Flash",
+        "creator": "InclusionAI",
+        "index": 33,
+        "blended": null
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-04",
     "added": [
       {

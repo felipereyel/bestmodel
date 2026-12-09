@@ -3,6 +3,19 @@
     "date": "2026-12-09",
     "added": [
       {
+        "name": "Nanbeige4.3-3B",
+        "creator": "Nanbeige",
+        "index": 15,
+        "blended": null
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
+    "date": "2026-12-09",
+    "added": [
+      {
         "name": "Solar Mini 4.5",
         "creator": "Upstage",
         "index": 24,

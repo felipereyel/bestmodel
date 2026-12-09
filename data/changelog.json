@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-09",
+    "added": [
+      {
+        "name": "Solar Mini 4.5",
+        "creator": "Upstage",
+        "index": 24,
+        "blended": 0.175
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "name": "Step 5",
+        "creator": "StepFun",
+        "fields": [
+          {
+            "field": "params",
+            "from": 600,
+            "to": null
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "added": [
       {

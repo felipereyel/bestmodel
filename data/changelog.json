@@ -1,5 +1,30 @@
 [
   {
+    "date": "2026-12-11",
+    "added": [
+      {
+        "name": "Qwen4 35B A3B (High)",
+        "creator": "Alibaba",
+        "index": 23,
+        "blended": 0.135
+      },
+      {
+        "name": "Qwen4 35B A3B (Low)",
+        "creator": "Alibaba",
+        "index": 23,
+        "blended": 0.135
+      },
+      {
+        "name": "Qwen4 35B A3B (Non-reasoning)",
+        "creator": "Alibaba",
+        "index": 14,
+        "blended": 0.135
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-10",
     "added": [
       {

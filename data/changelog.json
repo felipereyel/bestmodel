@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-15",
+    "added": [
+      {
+        "name": "Gemma 4 12B (Reasoning)",
+        "creator": "Google",
+        "index": 3,
+        "blended": null
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-12",
     "added": [
       {

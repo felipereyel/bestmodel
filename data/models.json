@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-12T05:49:34.296Z",
+  "fetched_at": "2026-12-15T10:00:30.357Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 181,
-  "open_weights_count": 67,
+  "count": 182,
+  "open_weights_count": 68,
   "models": [
     {
       "id": "8215372b-66ff-457b-855e-e8abeafc9571",
@@ -1282,6 +1282,28 @@
       "context": 1000000,
       "license": null,
       "url": "https://artificialanalysis.ai/models/gemini-4-neon"
+    },
+    {
+      "id": "feb02d3b-ff8d-4ed4-b165-13f8d4a7192c",
+      "name": "Gemma 4 12B (Reasoning)",
+      "slug": "gemma-4-12b",
+      "creator": "Google",
+      "index": 3,
+      "coding": null,
+      "math": null,
+      "blended": null,
+      "input": null,
+      "output": null,
+      "task": null,
+      "tps": null,
+      "ttft": null,
+      "params": 12,
+      "active_params": null,
+      "open_weights": true,
+      "size_class": "small",
+      "context": 262144,
+      "license": "Apache 2.0",
+      "url": "https://artificialanalysis.ai/models/gemma-4-12b"
     },
     {
       "id": "6e1b44ff-c227-496b-aef4-19b70cd18c76",

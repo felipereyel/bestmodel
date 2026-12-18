@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-17T21:59:41.675Z",
+  "fetched_at": "2026-12-18T12:35:55.907Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 185,
-  "open_weights_count": 71,
+  "count": 186,
+  "open_weights_count": 72,
   "models": [
     {
       "id": "8215372b-66ff-457b-855e-e8abeafc9571",
@@ -864,6 +864,28 @@
       "context": 1000000,
       "license": "MIT",
       "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1017-non-reasoning"
+    },
+    {
+      "id": "e7a54873-24ad-4b27-b49e-b8f3c6a4d7b0",
+      "name": "DeepSeek V4.1 Flash 1214 (High)",
+      "slug": "deepseek-v4-1-flash-1214-high",
+      "creator": "DeepSeek",
+      "index": 39,
+      "coding": null,
+      "math": null,
+      "blended": null,
+      "input": null,
+      "output": null,
+      "task": null,
+      "tps": null,
+      "ttft": null,
+      "params": 552,
+      "active_params": 16,
+      "open_weights": true,
+      "size_class": "large",
+      "context": 1000000,
+      "license": "MIT",
+      "url": "https://artificialanalysis.ai/models/deepseek-v4-1-flash-1214-high"
     },
     {
       "id": "80ecf181-9035-4955-b4b1-5fe885ebeb1d",

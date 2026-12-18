@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-18",
+    "added": [
+      {
+        "name": "DeepSeek V4.1 Flash 1214 (High)",
+        "creator": "DeepSeek",
+        "index": 39,
+        "blended": null
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-17",
     "added": [
       {

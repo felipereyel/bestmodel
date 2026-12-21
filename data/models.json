@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T05:01:52.968Z",
+  "fetched_at": "2026-12-21T05:28:34.534Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
@@ -1756,7 +1756,7 @@
       "blended": 0.15,
       "input": 0.1,
       "output": 0.3,
-      "task": 0.56,
+      "task": 0.58,
       "tps": null,
       "ttft": null,
       "params": 95,

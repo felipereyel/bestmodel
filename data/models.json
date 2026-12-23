@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-22T22:59:27.265Z",
+  "fetched_at": "2026-12-23T22:52:46.526Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
   "count": 109,
-  "open_weights_count": 24,
+  "open_weights_count": 26,
   "models": [
     {
       "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -1209,12 +1209,12 @@
       "task": 3.47,
       "tps": null,
       "ttft": null,
-      "params": null,
-      "active_params": null,
-      "open_weights": null,
-      "size_class": null,
-      "context": null,
-      "license": null,
+      "params": 754,
+      "active_params": 40,
+      "open_weights": true,
+      "size_class": "large",
+      "context": 1000000,
+      "license": "GLM-5.4 License",
       "url": "https://artificialanalysis.ai/models/glm-5-4-low"
     },
     {
@@ -1231,12 +1231,12 @@
       "task": 6.62,
       "tps": null,
       "ttft": null,
-      "params": null,
-      "active_params": null,
-      "open_weights": false,
+      "params": 754,
+      "active_params": 40,
+      "open_weights": true,
       "size_class": "large",
       "context": 1000000,
-      "license": null,
+      "license": "GLM-5.4 License",
       "url": "https://artificialanalysis.ai/models/glm-5-4"
     },
     {
@@ -2350,7 +2350,7 @@
       "blended": 0.2,
       "input": 0.1,
       "output": 0.5,
-      "task": 0.89,
+      "task": 0.92,
       "tps": null,
       "ttft": null,
       "params": null,

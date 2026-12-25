@@ -1,5 +1,18 @@
 [
   {
+    "date": "2026-12-25",
+    "added": [
+      {
+        "name": "Ling 3.3 Flash",
+        "creator": "InclusionAI",
+        "index": 41,
+        "blended": null
+      }
+    ],
+    "removed": [],
+    "changed": []
+  },
+  {
     "date": "2026-12-24",
     "added": [
       {

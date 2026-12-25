@@ -1,11 +1,11 @@
 {
-  "fetched_at": "2026-12-24T05:57:33.568Z",
+  "fetched_at": "2026-12-25T22:49:03.381Z",
   "source": "artificialanalysis.ai",
   "endpoint": "https://artificialanalysis.ai/api/v2/language/models/free",
   "intelligence_index_version": 5.1,
   "attribution": "Data from Artificial Analysis (https://artificialanalysis.ai/). Attribution required.",
-  "count": 110,
-  "open_weights_count": 26,
+  "count": 111,
+  "open_weights_count": 27,
   "models": [
     {
       "id": "d17d37b6-218d-4933-a82e-02a44da5d142",
@@ -1920,6 +1920,28 @@
       "context": 1048576,
       "license": "Mit",
       "url": "https://artificialanalysis.ai/models/ling-3-2-flash"
+    },
+    {
+      "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+      "name": "Ling 3.3 Flash",
+      "slug": "ling-3-3-flash",
+      "creator": "InclusionAI",
+      "index": 41,
+      "coding": null,
+      "math": null,
+      "blended": null,
+      "input": null,
+      "output": null,
+      "task": null,
+      "tps": null,
+      "ttft": null,
+      "params": 560,
+      "active_params": 25,
+      "open_weights": true,
+      "size_class": "large",
+      "context": 1048576,
+      "license": "MIT",
+      "url": "https://artificialanalysis.ai/models/ling-3-3-flash"
     },
     {
       "id": "24d8fdfe-6241-424e-b7b7-1b6efb06e4fb",
